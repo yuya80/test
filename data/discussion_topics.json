@@ -1,0 +1,188 @@
+{
+  "case_discussions": [
+    {
+      "week_range": "1-4",
+      "level": "beginner",
+      "topics": [
+        {
+          "title": "Netflix's Global Expansion Strategy",
+          "context": "Netflix expanded from a US DVD rental service to a global streaming platform with over 200 million subscribers.",
+          "discussion_prompts": [
+            "What were the key factors behind Netflix's successful international expansion?",
+            "How did Netflix adapt its content strategy for different markets?",
+            "What challenges did Netflix face when entering Asian markets?",
+            "Do you think Netflix's strategy is sustainable long-term? Why or why not?"
+          ],
+          "key_vocabulary": ["market penetration", "localization", "scalability", "first-mover advantage"]
+        },
+        {
+          "title": "Grab vs. Uber in Southeast Asia",
+          "context": "Grab, a Singapore-based company, successfully competed against Uber in Southeast Asia, eventually acquiring Uber's regional operations.",
+          "discussion_prompts": [
+            "What competitive advantages did Grab have over Uber in Southeast Asia?",
+            "How important was local knowledge in Grab's success?",
+            "What role did government regulation play in this market battle?",
+            "What lessons can multinational companies learn from this case?"
+          ],
+          "key_vocabulary": ["competitive advantage", "localization", "regulatory compliance", "market segmentation"]
+        },
+        {
+          "title": "Tesla's Disruption of the Auto Industry",
+          "context": "Tesla transformed from a niche electric car maker to the world's most valuable automaker.",
+          "discussion_prompts": [
+            "How did Tesla disrupt the traditional automotive industry?",
+            "What is Tesla's core competitive advantage?",
+            "Analyze Tesla's vertical integration strategy.",
+            "What risks does Tesla face going forward?"
+          ],
+          "key_vocabulary": ["disruptive innovation", "value proposition", "scalability", "brand equity"]
+        }
+      ]
+    },
+    {
+      "week_range": "5-8",
+      "level": "intermediate",
+      "topics": [
+        {
+          "title": "WeWork's Failed IPO",
+          "context": "WeWork's IPO attempt in 2019 collapsed due to governance concerns and questionable financials, causing its valuation to drop from $47 billion to under $10 billion.",
+          "discussion_prompts": [
+            "What governance failures led to WeWork's IPO collapse?",
+            "How should investors evaluate high-growth companies with significant losses?",
+            "What role did corporate culture play in WeWork's challenges?",
+            "If you were brought in as the new CEO, what would be your first three priorities?"
+          ],
+          "key_vocabulary": ["valuation", "due diligence", "burn rate", "corporate governance"]
+        },
+        {
+          "title": "Unilever's Sustainability Strategy",
+          "context": "Unilever committed to decoupling growth from environmental impact while increasing social impact.",
+          "discussion_prompts": [
+            "Can sustainability be a genuine competitive advantage or is it just PR?",
+            "How should companies balance profitability with social responsibility?",
+            "Analyze Unilever's triple bottom line approach.",
+            "What trade-offs does Unilever face in pursuing sustainability?"
+          ],
+          "key_vocabulary": ["triple bottom line", "CSR", "trade-off", "stakeholder analysis"]
+        },
+        {
+          "title": "Airbnb's Recovery from COVID-19",
+          "context": "Airbnb's business was devastated by COVID-19 but the company successfully IPO'd in December 2020.",
+          "discussion_prompts": [
+            "How did Airbnb pivot its strategy during the pandemic?",
+            "What leadership decisions were most critical for Airbnb's survival?",
+            "How did Airbnb manage its relationship with hosts during the crisis?",
+            "What does Airbnb's recovery tell us about organizational resilience?"
+          ],
+          "key_vocabulary": ["pivot", "change management", "working capital", "stakeholder analysis"]
+        }
+      ]
+    },
+    {
+      "week_range": "9-12",
+      "level": "intermediate-advanced",
+      "topics": [
+        {
+          "title": "Singapore Airlines: Premium in a Low-Cost World",
+          "context": "Singapore Airlines maintains its premium positioning while budget carriers capture growing market share in Asia.",
+          "discussion_prompts": [
+            "How does Singapore Airlines maintain its premium brand in a price-sensitive market?",
+            "Should SIA launch a separate budget carrier, and if so, how should it be positioned?",
+            "Apply Porter's Five Forces to analyze the Asian airline industry.",
+            "What role does Singapore's national identity play in SIA's brand strategy?"
+          ],
+          "key_vocabulary": ["brand equity", "competitive advantage", "market segmentation", "Porter's Five Forces"]
+        },
+        {
+          "title": "ByteDance's Global Ambitions",
+          "context": "ByteDance (TikTok's parent company) navigates geopolitical tensions while trying to expand globally.",
+          "discussion_prompts": [
+            "How should ByteDance balance growth ambitions with geopolitical risks?",
+            "What negotiation strategies should ByteDance employ with US regulators?",
+            "Compare TikTok's localization strategy across different markets.",
+            "What lessons can Chinese tech companies learn from ByteDance's experience?"
+          ],
+          "key_vocabulary": ["BATNA", "regulatory compliance", "cultural intelligence", "emerging market"]
+        }
+      ]
+    },
+    {
+      "week_range": "13-16",
+      "level": "advanced",
+      "topics": [
+        {
+          "title": "The Future of Banking in Southeast Asia",
+          "context": "Digital banks, fintech, and traditional banks compete for customers in one of the world's fastest-growing financial markets.",
+          "discussion_prompts": [
+            "Present a 5-minute pitch for a new digital banking product targeting millennials in Singapore.",
+            "What regulatory challenges do digital banks face compared to traditional banks?",
+            "How should traditional banks respond to fintech disruption?",
+            "Build a go-to-market strategy for a digital bank launching in Indonesia."
+          ],
+          "key_vocabulary": ["digital transformation", "go-to-market strategy", "regulatory compliance", "FDI"]
+        },
+        {
+          "title": "Succession Planning at a Family Business",
+          "context": "A third-generation family business in Asia faces the challenge of professionalizing management while maintaining family control.",
+          "discussion_prompts": [
+            "What are the key challenges in transitioning leadership in Asian family businesses?",
+            "How should the board balance family interests with professional management?",
+            "Present your recommendations to the family board (role-play exercise).",
+            "What governance structures would you recommend?"
+          ],
+          "key_vocabulary": ["fiduciary duty", "conflict of interest", "change management", "buy-in"]
+        }
+      ]
+    },
+    {
+      "week_range": "17-24",
+      "level": "advanced",
+      "topics": [
+        {
+          "title": "Building an AI Startup in Singapore",
+          "context": "You are pitching an AI-powered supply chain optimization startup to investors at a Singapore venture capital firm.",
+          "discussion_prompts": [
+            "Deliver a 3-minute elevator pitch for your startup.",
+            "Defend your financial projections during a Q&A session.",
+            "Negotiate term sheet conditions with a potential investor (role-play).",
+            "Present your exit strategy to the board."
+          ],
+          "key_vocabulary": ["MVP", "product-market fit", "runway", "exit strategy", "elevator pitch"]
+        },
+        {
+          "title": "Cross-Border M&A: Japanese Company Acquiring a Singapore Startup",
+          "context": "A large Japanese corporation wants to acquire a fast-growing Singapore-based tech startup to accelerate its digital transformation.",
+          "discussion_prompts": [
+            "What cultural challenges might arise in this cross-border acquisition?",
+            "How should the startup founders negotiate to protect their team and vision?",
+            "Analyze the synergies and risks of this acquisition.",
+            "Present the integration plan to both companies' leadership teams."
+          ],
+          "key_vocabulary": ["synergy", "due diligence", "cultural intelligence", "win-win", "concession"]
+        }
+      ]
+    }
+  ],
+  "daily_speaking_prompts": [
+    "Describe a business decision you made recently and explain your reasoning.",
+    "If you could start any business in Southeast Asia, what would it be and why?",
+    "Explain a complex concept from your work experience to a non-expert.",
+    "What do you think is the biggest challenge facing businesses in Asia today?",
+    "Describe a time when you had to persuade someone to change their mind.",
+    "If you were CEO of a struggling company, what would be your first three actions?",
+    "Explain the difference between a good manager and a great leader.",
+    "What emerging technology do you think will most impact business in the next 5 years?",
+    "Describe a negotiation you've been involved in. What would you do differently?",
+    "What makes Singapore unique as a business hub compared to other Asian cities?",
+    "How would you handle a team conflict between two senior members?",
+    "Present the case for or against remote work in a post-pandemic world.",
+    "What ethical dilemma have you faced in your career and how did you resolve it?",
+    "Analyze the pros and cons of entering a new market versus deepening an existing one.",
+    "How would you pitch your MBA experience to a future employer?",
+    "Describe the most important lesson you've learned from a business failure.",
+    "What role should government play in regulating big tech companies?",
+    "How would you build a diverse and inclusive team?",
+    "Explain why data-driven decision making is important, using a specific example.",
+    "What advice would you give to someone starting their MBA journey?"
+  ]
+}

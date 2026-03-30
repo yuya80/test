@@ -1,0 +1,105 @@
+{
+  "pronunciation_drills": {
+    "business_tongue_twisters": [
+      "The strategic stakeholder's stock split specifically strengthened shareholder satisfaction.",
+      "Peter's portfolio performed particularly poorly post-pandemic.",
+      "Thirty-three thousand thriving threads through three thriving free-trade agreements.",
+      "She sells sustainable solutions to six sick Silicon Valley startups.",
+      "The critical quarterly report required rigorous revenue review."
+    ],
+    "commonly_mispronounced": [
+      {"word": "entrepreneur", "phonetic": "ˌɑːn.trə.prəˈnɜːr", "tip": "4 syllables: on-truh-pruh-NUR"},
+      {"word": "revenue", "phonetic": "ˈrev.ən.uː", "tip": "3 syllables: REV-uh-noo"},
+      {"word": "hierarchy", "phonetic": "ˈhaɪə.rɑːr.ki", "tip": "4 syllables: HI-uh-rar-kee"},
+      {"word": "algorithm", "phonetic": "ˈæl.ɡə.rɪð.əm", "tip": "4 syllables: AL-guh-rith-um"},
+      {"word": "analysis", "phonetic": "əˈnæl.ə.sɪs", "tip": "4 syllables: uh-NAL-uh-sis"},
+      {"word": "strategic", "phonetic": "strəˈtiː.dʒɪk", "tip": "3 syllables: struh-TEE-jik"},
+      {"word": "niche", "phonetic": "niːʃ / nɪtʃ", "tip": "Both NEESH and NITCH are acceptable"},
+      {"word": "synopsis", "phonetic": "sɪˈnɒp.sɪs", "tip": "3 syllables: sih-NOP-sis"},
+      {"word": "cache", "phonetic": "kæʃ", "tip": "Rhymes with 'cash', NOT 'catch'"},
+      {"word": "equity", "phonetic": "ˈek.wɪ.ti", "tip": "3 syllables: EK-wih-tee"}
+    ]
+  },
+  "fluency_builders": {
+    "opinion_starters": [
+      "In my view, ...",
+      "From my perspective, ...",
+      "I would argue that ...",
+      "Based on my experience, ...",
+      "I'm inclined to think that ...",
+      "There's a strong case for ...",
+      "I fundamentally believe that ...",
+      "The evidence suggests that ...",
+      "One could argue that ...",
+      "It seems to me that ..."
+    ],
+    "agreeing_phrases": [
+      "I completely agree with that point.",
+      "That's an excellent observation.",
+      "I'd like to build on what you just said.",
+      "That resonates with my experience as well.",
+      "You've raised a very valid point.",
+      "I share that perspective.",
+      "That aligns with what I was thinking.",
+      "Absolutely — and I'd add that ..."
+    ],
+    "disagreeing_politely": [
+      "I see your point, but I'd like to offer an alternative perspective.",
+      "That's an interesting viewpoint, though I think we should also consider ...",
+      "I respectfully disagree because ...",
+      "While I understand the reasoning, the data suggests otherwise.",
+      "I appreciate that perspective, but let me play devil's advocate here.",
+      "That's a fair point, however ...",
+      "I'm not entirely convinced because ...",
+      "I think there might be another way to look at this."
+    ],
+    "asking_for_clarification": [
+      "Could you elaborate on that point?",
+      "I'd like to make sure I understand correctly — are you saying that ...?",
+      "Could you walk me through your reasoning?",
+      "That's interesting — what do you mean by ...?",
+      "Can you give me a specific example?",
+      "Just to clarify, are you referring to ...?",
+      "I want to make sure we're on the same page — ..."
+    ],
+    "summarizing": [
+      "To summarize the key points ...",
+      "In essence, what we're saying is ...",
+      "The main takeaway here is ...",
+      "If I were to distill this down, ...",
+      "Let me recap the main arguments ...",
+      "The bottom line is ...",
+      "To put it succinctly, ..."
+    ]
+  },
+  "daily_exercises": {
+    "morning_warmup": {
+      "duration_minutes": 10,
+      "steps": [
+        "Read one business article aloud for 3 minutes (BBC Business, Bloomberg, or Financial Times)",
+        "Record yourself summarizing the article in 2 minutes",
+        "Practice 5 vocabulary words from your current week's list",
+        "Repeat 2 tongue twisters 3 times each"
+      ]
+    },
+    "lunch_practice": {
+      "duration_minutes": 15,
+      "steps": [
+        "Listen to a 5-minute business podcast segment (e.g., HBR IdeaCast, The Economist)",
+        "Summarize what you heard in your own words (3 minutes)",
+        "Practice responding to one discussion prompt from today's topic (5 minutes)",
+        "Review and use 3 fluency builder phrases in context (2 minutes)"
+      ]
+    },
+    "evening_session": {
+      "duration_minutes": 20,
+      "steps": [
+        "Prepare a 3-minute presentation on a given business topic",
+        "Record yourself delivering the presentation",
+        "Listen to your recording and note areas for improvement",
+        "Practice the improved version once more",
+        "Review today's vocabulary using flashcard mode"
+      ]
+    }
+  }
+}

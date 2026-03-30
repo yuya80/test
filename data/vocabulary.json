@@ -1,0 +1,143 @@
+{
+  "week_1_4": {
+    "title": "Business Fundamentals",
+    "categories": {
+      "finance": [
+        {"term": "ROI (Return on Investment)", "definition": "A measure of profitability that evaluates the efficiency of an investment", "example": "The ROI on this project exceeded our expectations at 35%."},
+        {"term": "EBITDA", "definition": "Earnings Before Interest, Taxes, Depreciation, and Amortization", "example": "Our EBITDA margin improved by 3 percentage points this quarter."},
+        {"term": "cash flow", "definition": "The net amount of cash moving in and out of a business", "example": "We need to focus on improving our operating cash flow."},
+        {"term": "leverage", "definition": "The use of borrowed capital or debt to increase potential return", "example": "The company is highly leveraged, which increases both risk and potential returns."},
+        {"term": "valuation", "definition": "The process of determining the current worth of an asset or company", "example": "The startup's valuation reached $2 billion after the Series C round."},
+        {"term": "bottom line", "definition": "The final profit or loss; net income", "example": "Cost-cutting measures significantly improved our bottom line."},
+        {"term": "due diligence", "definition": "Comprehensive appraisal of a business before signing a contract", "example": "We conducted thorough due diligence before the acquisition."},
+        {"term": "capital expenditure (CapEx)", "definition": "Funds used to acquire or upgrade physical assets", "example": "Our CapEx budget for next year includes new manufacturing equipment."},
+        {"term": "working capital", "definition": "Current assets minus current liabilities", "example": "Efficient working capital management is crucial for our liquidity."},
+        {"term": "burn rate", "definition": "The rate at which a company spends its cash reserves", "example": "At our current burn rate, we have 18 months of runway."}
+      ],
+      "strategy": [
+        {"term": "competitive advantage", "definition": "A condition that puts a company in a superior business position", "example": "Our proprietary technology gives us a sustainable competitive advantage."},
+        {"term": "market penetration", "definition": "Strategy to increase market share for existing products", "example": "We're pursuing an aggressive market penetration strategy in Southeast Asia."},
+        {"term": "value proposition", "definition": "The promise of value to be delivered to customers", "example": "Our value proposition centers on reducing operational costs by 40%."},
+        {"term": "scalability", "definition": "The ability of a system or business to handle growth", "example": "The platform's scalability allows us to serve millions of users."},
+        {"term": "pivot", "definition": "A fundamental change in business strategy", "example": "The company pivoted from B2C to B2B after analyzing market demand."},
+        {"term": "synergy", "definition": "The combined effect greater than the sum of individual parts", "example": "The merger created significant synergies in supply chain operations."},
+        {"term": "disruptive innovation", "definition": "Innovation that creates new markets and displaces established ones", "example": "Ride-sharing apps were a disruptive innovation in the transportation industry."},
+        {"term": "first-mover advantage", "definition": "Advantage gained by being the first to enter a market", "example": "Their first-mover advantage in the market has been difficult to overcome."},
+        {"term": "blue ocean strategy", "definition": "Creating uncontested market space rather than competing in existing markets", "example": "Instead of competing on price, we pursued a blue ocean strategy."},
+        {"term": "core competency", "definition": "A unique capability that provides competitive advantage", "example": "Data analytics is our core competency that differentiates us."}
+      ],
+      "marketing": [
+        {"term": "brand equity", "definition": "The commercial value derived from consumer perception of a brand", "example": "Years of consistent quality have built strong brand equity."},
+        {"term": "customer acquisition cost (CAC)", "definition": "The cost of convincing a customer to buy a product", "example": "We need to reduce our CAC to improve unit economics."},
+        {"term": "lifetime value (LTV)", "definition": "The total revenue expected from a single customer account", "example": "Our LTV to CAC ratio is 3:1, which is healthy for our industry."},
+        {"term": "go-to-market strategy", "definition": "Plan for launching a product to market", "example": "Our go-to-market strategy focuses on enterprise clients first."},
+        {"term": "market segmentation", "definition": "Dividing a market into distinct groups of buyers", "example": "Through market segmentation, we identified three key customer personas."}
+      ],
+      "operations": [
+        {"term": "supply chain", "definition": "The network of organizations involved in producing and delivering a product", "example": "We need to diversify our supply chain to reduce risk."},
+        {"term": "lean management", "definition": "Systematic method for waste minimization", "example": "Implementing lean management reduced our production costs by 20%."},
+        {"term": "KPI (Key Performance Indicator)", "definition": "Measurable values that demonstrate business effectiveness", "example": "Customer satisfaction is one of our most important KPIs."},
+        {"term": "throughput", "definition": "The rate at which a system produces output", "example": "The new process increased our throughput by 50%."},
+        {"term": "bottleneck", "definition": "A point of congestion that slows the overall process", "example": "The approval process is a bottleneck in our product development cycle."}
+      ]
+    }
+  },
+  "week_5_8": {
+    "title": "Case Discussion & Analysis",
+    "categories": {
+      "frameworks": [
+        {"term": "SWOT analysis", "definition": "Framework examining Strengths, Weaknesses, Opportunities, Threats", "example": "Let's start our analysis with a SWOT framework."},
+        {"term": "Porter's Five Forces", "definition": "Framework analyzing competitive forces in an industry", "example": "Porter's Five Forces reveals high supplier bargaining power in this industry."},
+        {"term": "BCG Matrix", "definition": "Portfolio management framework classifying products by growth and market share", "example": "According to the BCG Matrix, this product line is a cash cow."},
+        {"term": "stakeholder analysis", "definition": "Identifying and assessing the influence of key people or groups", "example": "Our stakeholder analysis revealed conflicting interests between departments."},
+        {"term": "root cause analysis", "definition": "Method of identifying the fundamental cause of a problem", "example": "Root cause analysis showed the issue stemmed from inadequate training."}
+      ],
+      "discussion_language": [
+        {"term": "to play devil's advocate", "definition": "To argue against a position for the sake of discussion", "example": "Let me play devil's advocate here — what if the market doesn't grow as projected?"},
+        {"term": "to drill down into", "definition": "To examine something in detail", "example": "Let's drill down into the financial assumptions behind this forecast."},
+        {"term": "to push back on", "definition": "To challenge or resist an idea", "example": "I'd like to push back on the assumption that customers will accept a price increase."},
+        {"term": "to circle back", "definition": "To return to a topic later", "example": "Let's circle back to the pricing discussion after we review the data."},
+        {"term": "to unpack", "definition": "To analyze or examine in detail", "example": "Let's unpack the implications of entering the Chinese market."},
+        {"term": "trade-off", "definition": "A balance achieved between two desirable but incompatible features", "example": "There's always a trade-off between speed to market and product quality."},
+        {"term": "takeaway", "definition": "A key point or conclusion from a discussion", "example": "My main takeaway from this case is the importance of timing in market entry."},
+        {"term": "actionable insight", "definition": "A conclusion that leads to specific actions", "example": "The data provides actionable insights for improving customer retention."}
+      ]
+    }
+  },
+  "week_9_12": {
+    "title": "Leadership & Negotiations",
+    "categories": {
+      "leadership": [
+        {"term": "emotional intelligence", "definition": "The ability to understand and manage your own and others' emotions", "example": "High emotional intelligence is critical for effective team leadership."},
+        {"term": "servant leadership", "definition": "A leadership philosophy focused on serving others first", "example": "She practiced servant leadership by prioritizing her team's development."},
+        {"term": "change management", "definition": "The approach to transitioning individuals and organizations", "example": "Effective change management was key to the successful digital transformation."},
+        {"term": "cross-functional team", "definition": "A team with members from different departments", "example": "We assembled a cross-functional team to tackle the product launch."},
+        {"term": "buy-in", "definition": "Agreement and support from stakeholders", "example": "We need buy-in from senior management before proceeding."}
+      ],
+      "negotiation": [
+        {"term": "BATNA", "definition": "Best Alternative To a Negotiated Agreement", "example": "Knowing our BATNA gave us confidence to walk away from a bad deal."},
+        {"term": "win-win", "definition": "An outcome beneficial to all parties", "example": "We structured the deal to create a win-win for both companies."},
+        {"term": "leverage point", "definition": "A position of advantage in a negotiation", "example": "Our exclusive patent is a key leverage point in these negotiations."},
+        {"term": "concession", "definition": "Something given up in a negotiation to reach agreement", "example": "We made a concession on price in exchange for a longer contract term."},
+        {"term": "anchor", "definition": "The first number or offer in a negotiation that sets expectations", "example": "By anchoring high, we left room for negotiation while protecting our margin."}
+      ]
+    }
+  },
+  "week_13_16": {
+    "title": "Presentations & Communication",
+    "categories": {
+      "presentation_phrases": [
+        {"term": "opening hook", "definition": "An engaging opening statement", "example": "What if I told you that 80% of digital transformations fail? Today, I'll show you why — and how to beat the odds."},
+        {"term": "signposting", "definition": "Language that guides the audience through your presentation", "example": "I'll cover three main points today: first, the market opportunity; second, our strategy; and third, the financial projections."},
+        {"term": "transition phrases", "definition": "Language connecting different sections", "example": "Now that we've examined the problem, let's turn to the solution."},
+        {"term": "call to action", "definition": "A statement urging the audience to take specific action", "example": "I urge the board to approve this investment — the window of opportunity is closing."},
+        {"term": "handling Q&A", "definition": "Techniques for managing audience questions", "example": "That's an excellent question. Let me address it from two angles."}
+      ],
+      "persuasion": [
+        {"term": "data-driven argument", "definition": "An argument supported by quantitative evidence", "example": "The data clearly shows a 25% increase in customer retention after implementing the program."},
+        {"term": "anecdotal evidence", "definition": "Evidence based on personal accounts rather than data", "example": "While anecdotal, this customer story illustrates the impact of our service."},
+        {"term": "counterargument", "definition": "An argument opposing the main thesis", "example": "Some might argue the market is too competitive, but our differentiation strategy addresses this."},
+        {"term": "rhetorical question", "definition": "A question asked for effect rather than an answer", "example": "Can we really afford to ignore a market growing at 30% annually?"},
+        {"term": "elevator pitch", "definition": "A brief, persuasive summary of an idea", "example": "In 30 seconds: we help SMEs reduce energy costs by 40% using AI-powered optimization."}
+      ]
+    }
+  },
+  "week_17_20": {
+    "title": "Global Business & Ethics",
+    "categories": {
+      "global_business": [
+        {"term": "emerging market", "definition": "A developing country's economy showing rapid growth", "example": "Southeast Asian emerging markets present significant opportunities."},
+        {"term": "foreign direct investment (FDI)", "definition": "Investment from one country into business interests in another", "example": "Singapore attracts significant FDI due to its business-friendly policies."},
+        {"term": "cultural intelligence", "definition": "Capability to function effectively across cultures", "example": "High cultural intelligence is essential for managing diverse teams at NUS."},
+        {"term": "localization", "definition": "Adapting a product or strategy for a specific market", "example": "Our localization strategy for Japan required significant product modifications."},
+        {"term": "regulatory compliance", "definition": "Adhering to laws and regulations in business operations", "example": "Regulatory compliance in financial services has become increasingly complex."}
+      ],
+      "ethics": [
+        {"term": "corporate social responsibility (CSR)", "definition": "A company's commitment to social and environmental accountability", "example": "Our CSR initiatives include carbon neutrality by 2030."},
+        {"term": "triple bottom line", "definition": "Framework measuring social, environmental, and financial performance", "example": "We evaluate success using the triple bottom line approach."},
+        {"term": "conflict of interest", "definition": "A situation where personal interests may compromise professional judgment", "example": "Board members must disclose any potential conflicts of interest."},
+        {"term": "whistleblower", "definition": "A person who exposes unethical or illegal activities", "example": "Whistleblower protections are essential for corporate governance."},
+        {"term": "fiduciary duty", "definition": "Legal obligation to act in another party's best interest", "example": "Directors have a fiduciary duty to act in shareholders' best interests."}
+      ]
+    }
+  },
+  "week_21_24": {
+    "title": "Advanced Topics & Integration",
+    "categories": {
+      "entrepreneurship": [
+        {"term": "minimum viable product (MVP)", "definition": "The simplest version of a product that can be released", "example": "We launched our MVP within three months to test market demand."},
+        {"term": "product-market fit", "definition": "The degree to which a product satisfies market demand", "example": "Achieving product-market fit was the turning point for our startup."},
+        {"term": "runway", "definition": "The amount of time a startup can operate before running out of cash", "example": "With this funding round, we have 24 months of runway."},
+        {"term": "bootstrapping", "definition": "Building a business without external funding", "example": "We bootstrapped the company for two years before seeking venture capital."},
+        {"term": "exit strategy", "definition": "A planned approach to leaving a business investment", "example": "Our exit strategy includes a potential IPO within five years."}
+      ],
+      "technology": [
+        {"term": "digital transformation", "definition": "Integration of digital technology into all areas of business", "example": "Digital transformation has fundamentally changed how we interact with customers."},
+        {"term": "artificial intelligence", "definition": "Computer systems that can perform tasks requiring human intelligence", "example": "We're leveraging artificial intelligence to optimize our supply chain."},
+        {"term": "blockchain", "definition": "A distributed ledger technology for secure transactions", "example": "Blockchain technology could revolutionize supply chain transparency."},
+        {"term": "big data analytics", "definition": "The process of examining large datasets to find patterns", "example": "Big data analytics revealed previously unseen customer behavior patterns."},
+        {"term": "cybersecurity", "definition": "Protection of computer systems from theft or damage", "example": "Cybersecurity is now a board-level concern for most enterprises."}
+      ]
+    }
+  }
+}
